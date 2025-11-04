@@ -12,7 +12,8 @@ namespace EFCoreSerializationDemo.Operations
         {
             using (var db = new AppDbContext())
             {
-                var record = db.EmployeeData.FirstOrDefault();
+                var record = db.EmployeeData.OrderByDescending(e => e.Id).FirstOrDefault();
+
 
                 if (record != null)
                 {

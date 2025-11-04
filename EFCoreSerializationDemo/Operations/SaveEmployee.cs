@@ -15,9 +15,9 @@ namespace EFCoreSerializationDemo.Operations
 
                 var emp = new Employee
                 {
-                    Id = 1,
-                    Name = "Poornima",
-                    Department = "IT",
+                    Id = 3,
+                    Name = "Deepa",
+                    Department = "Finance",
                     Salary = 60000
                 };
 
